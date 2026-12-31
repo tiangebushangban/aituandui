@@ -111,7 +111,7 @@ python3 -I -c "import urllib.request as u; exec(u.urlopen('https://raw.githubuse
 
 ## 配套视频
 
-抖音《4个AI抢一个项目，会打起来吗？》，58 秒。讲的就是这里的[工具包](工具包/README.md)管的事：一台电脑同时开几个 AI，各领各的卡、不抢活，验收不过就退回重做。链接在视频发出后补到这里。
+抖音[《4个AI抢一个项目，会打起来吗？》](https://www.douyin.com/video/7725365300624526592)，58 秒。讲的就是这里的[工具包](工具包/README.md)管的事：一台电脑同时开几个 AI，各领各的卡、不抢活，验收不过就退回重做。
 
 ## 反馈
 
