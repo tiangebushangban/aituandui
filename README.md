@@ -113,7 +113,7 @@ python3 -I -c "import urllib.request as u; exec(u.urlopen('https://raw.githubuse
 
 ## 配套视频
 
-抖音[《4个AI抢一个项目，会打起来吗？》](https://www.douyin.com/video/7725365300624526592)，58 秒。讲的就是这里的[工具包](工具包/README.md)管的事：一台电脑同时开几个 AI，各领各的卡、不抢活，验收不过就退回重做。
+抖音[《怎么让 6 个 Claude 同时干活？就三步》](https://www.douyin.com/video/7725774397969075456)，29 秒。六个 AI 各用各的文件夹，同时把这里的[工具包](工具包/README.md)查了一遍，再派第七个没参与的挨个核；核实的 5 处毛病已经修好。
 
 ## 反馈
 
